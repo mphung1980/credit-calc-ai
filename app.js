@@ -8,7 +8,7 @@ const API_KEY = "AIzaSyDHhEFWCAJn710GRup_I-cyPQtziVS5-rU";
 
 // --- Gemini Service ---
 let ai;
-if (API_KEY && API_KEY !== "YOUR_API_KEY_HERE") {
+if (API_KEY && API_KEY !== "AIzaSyDHhEFWCAJn710GRup_I-cyPQtziVS5-rU") {
   ai = new GoogleGenAI({ apiKey: API_KEY });
 }
 
@@ -296,3 +296,4 @@ root.render(
   </React.StrictMode>
 
 );
+
