@@ -4,11 +4,11 @@ import { GoogleGenAI, Type } from "@google/genai";
 
 // IMPORTANT: PASTE YOUR GEMINI API KEY HERE
 // To get a key, visit https://makersuite.google.com/app/apikey
-const API_KEY = "AIzaSyDHhEFWCAJn710GRup_I-cyPQtziVS5-rU";
+const API_KEY = "ENTER API KEY HERE";
 
 // --- Gemini Service ---
 let ai;
-if (API_KEY && API_KEY !== "AIzaSyDHhEFWCAJn710GRup_I-cyPQtziVS5-rU") {
+if (API_KEY && API_KEY !== "ENTER API KEY HERE") {
   ai = new GoogleGenAI({ apiKey: API_KEY });
 }
 
@@ -296,4 +296,5 @@ root.render(
   </React.StrictMode>
 
 );
+
 
